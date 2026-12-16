@@ -50,10 +50,10 @@ Built with Streamlit and Plotly. Pick a store, an item and any combination of mo
 
 ## How to run
 ```bash
-git clone https://github.com/<your-username>/demand-forecasting.git
+git clone https://github.com/Veddddikaa/demand-forecasting.git
 cd demand-forecasting
 python -m venv .venv
-.venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
+.venv\Scripts\activate          
 pip install -r requirements.txt
 
 # Dashboard (works immediately, predictions are included in the repo)
