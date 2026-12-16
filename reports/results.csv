@@ -1,0 +1,4 @@
+model,MAE,RMSE,MAPE_%
+Naive (lag_7),8.841,11.597,17.94
+Random Forest,6.28,8.183,12.89
+Gradient Boosting,6.113,7.936,12.64
